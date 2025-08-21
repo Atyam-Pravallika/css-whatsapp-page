@@ -1,0 +1,75 @@
+.container{
+    height: 600px;
+    width:500px;
+    border: 5px solid;
+    border-radius: 50px;
+    margin-left:450px;
+    overflow: scroll;
+    scrollbar-width: none;
+    background-image: url("https://i.pinimg.com/236x/4e/ab/e0/4eabe0b46e7b5ef2d056362a7aa85ba6.jpg");
+}
+.head{
+    position:fixed;
+    top:10px;
+    border-radius: 50px 50px 0px 0px;
+    background-color:aquamarine;
+    width:500px;
+    height:70px;
+}
+.head i {
+    font-size:xx-large;
+    /*background-color: bisque;*/
+     padding-left: 20px;
+     padding-bottom: 50px;
+     margin-bottom: 20px;    
+}
+.head h4{
+    display: inline-block;
+    margin-left: 20px;
+    font-size: x-large;
+}
+.chatarea{
+    margin-top: 70px;
+    padding-bottom: 70px;
+}
+.date{
+    position:sticky;
+    top: 80px;
+    padding:10px;
+    margin-left: 190px;
+    border-radius:50px;
+    background-color: blanchedalmond;
+    width:80px;
+}
+.left {  
+     margin-left:auto;
+     max-width:50%;
+     border-radius: 50px;
+     background-color:cadetblue;
+     width:fit-content;
+     padding: 10px;
+     margin-bottom:4px;
+}
+.right {               
+    border-radius: 50px;
+    background-color:cadetblue;
+    max-width: 50%;
+    width:fit-content;
+    margin-bottom: 4px;
+    margin-right: auto;
+    padding:10px;    
+}
+.footer{
+    position:fixed;
+    bottom:85px;
+    height:40px;
+    width:500px;
+    padding-top:8px;
+    border-radius: 0px 0px 50px 50px;
+    background-color:rgb(163, 162, 162);
+}
+.footer i {
+    font-size:x-large ;
+   margin-left: 10px;
+   
+}
